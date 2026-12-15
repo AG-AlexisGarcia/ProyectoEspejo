@@ -1,0 +1,23 @@
+<nav class="filtros" aria-label="Filtrar tareas">
+  <button
+    type="button"
+    [class.activo]="filtroActivo === 'todas'"
+    (click)="seleccionarFiltro('todas')"
+  >
+    Todas
+  </button>
+  <button
+    type="button"
+    [class.activo]="filtroActivo === 'pendientes'"
+    (click)="seleccionarFiltro('pendientes')"
+  >
+    Pendientes
+  </button>
+  <button
+    type="button"
+    [class.activo]="filtroActivo === 'completadas'"
+    (click)="seleccionarFiltro('completadas')"
+  >
+    Completadas
+  </button>
+</nav>

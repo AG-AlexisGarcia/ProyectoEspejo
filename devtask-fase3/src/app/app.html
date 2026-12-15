@@ -1,0 +1,26 @@
+<header>
+  <h1>DevTask</h1>
+</header>
+
+<main>
+  <app-task-form (tareaCreada)="onAgregarTarea($event)"></app-task-form>
+
+  <app-task-filter
+    [filtroActivo]="filtroActual"
+    (filtroCambiado)="onCambiarFiltro($event)"
+  ></app-task-filter>
+
+  @if (tareas.length === 0) {
+    <p>No hay tareas para mostrar.</p>
+  } @else {
+    <ul>
+      @for (tarea of tareas; track tarea.id) {
+        <app-task-item
+          [tarea]="tarea"
+          (toggleEstado)="onCambiarEstado($event)"
+          (eliminar)="onEliminarTarea($event)"
+        ></app-task-item>
+      }
+    </ul>
+  }
+</main>

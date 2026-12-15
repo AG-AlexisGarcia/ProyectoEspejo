@@ -1,0 +1,15 @@
+<form (submit)="onSubmit($event)">
+  <input
+    type="text"
+    name="titulo"
+    [(ngModel)]="titulo"
+    placeholder="Nueva tarea..."
+    required
+  />
+  <select name="prioridad" [(ngModel)]="prioridad">
+    <option value="Alta">Alta</option>
+    <option value="Media">Media</option>
+    <option value="Baja">Baja</option>
+  </select>
+  <button type="submit">Añadir</button>
+</form>

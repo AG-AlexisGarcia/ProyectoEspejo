@@ -1,0 +1,10 @@
+<li>
+  <span
+    [class.completada]="tarea.completada"
+    (click)="onCambiarEstado()"
+    style="cursor: pointer;"
+  >
+    [{{ tarea.prioridad }}] {{ tarea.titulo }}
+  </span>
+  <button type="button" (click)="onEliminar()">Eliminar</button>
+</li>
